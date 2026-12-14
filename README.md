@@ -45,7 +45,7 @@ chat-with-neon/
 ## Clone the repository
 
 ```bash
-git clone https://github.com/andrelandgraf/chat-with-neon.git
+git clone https://github.com/neon-solutions/chat-with-neon.git
 cd chat-with-neon
 ```
 
